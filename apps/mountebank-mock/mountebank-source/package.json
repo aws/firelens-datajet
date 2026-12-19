@@ -90,14 +90,14 @@
   "devDependencies": {
     "eslint": "8.41.0",
     "eslint-plugin-node": "11.1.0",
-    "firebase-tools": "^14.11.2",
+    "firebase-tools": "^16.0.1",
     "jsdoc": "4.0.0",
     "jsdom": "21.1.0",
     "license-checker": "25.0.1",
     "mocha": "10.8.2",
     "mocha-multi-reporters": "1.5.1",
     "nc": "^0.0.0",
-    "nyc": "^15.1.0",
+    "nyc": "^18.0.0",
     "snyk": "1.1297.3",
     "w3cjs": "^0.1.21"
   },
